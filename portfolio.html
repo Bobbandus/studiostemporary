@@ -29,6 +29,12 @@
     .pf-page h1{font-size:clamp(3rem,12vw,9rem);margin:0}
     .pf-intro-copy{max-width:45ch;margin:1.1rem 0 0;padding-left:.9rem;border-left:3px solid var(--accent);color:var(--text-muted);font-size:clamp(1rem,2vw,1.3rem)}
     .pf-section-label{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding:.9rem 0;color:var(--text-muted);font-size:.75rem;line-height:1.5}
+    .pf-about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1rem,5vw,4rem);padding:clamp(1.35rem,4vw,2.7rem);margin-bottom:clamp(2rem,6vw,4rem);background:var(--bg-alt);border:1px solid var(--line);border-radius:16px}
+    .pf-about h2{font-size:clamp(1.7rem,4.6vw,3.35rem)}
+    .pf-about-copy{color:var(--text);max-width:62ch}
+    .pf-about-copy p+p{margin-top:.7rem;color:var(--text-muted)}
+    .pf-about-copy a{display:inline-block;margin-top:.85rem;color:var(--accent);font:700 .75rem/1.5 var(--font-mono);text-transform:uppercase;letter-spacing:.08em;text-decoration:underline;text-underline-offset:.25em}
+    @media(max-width:44rem){.pf-about{grid-template-columns:1fr}}
     .pf-section-label span{color:var(--gold)}
     .pf-projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,2rem);padding-bottom:clamp(2.4rem,6vw,4.2rem)}
     .pf-project{min-width:0;background:var(--bg-raised);border:1px solid var(--line);border-radius:16px;padding:.65rem}
@@ -57,6 +63,7 @@
     <a class="pf-wordmark" href="/" aria-label="A+ Studios, länkhubb"><strong>A<span>+</span></strong><small>Studios</small></a>
     <nav class="pf-nav" aria-label="Huvudmeny">
       <a href="/home">Webbplats</a>
+      <a href="#om-oss">Om oss</a>
       <a href="/kontakt">Kontakt</a>
     </nav>
   </header>
@@ -66,6 +73,17 @@
       <h1>Portfolio.</h1>
       <p class="pf-intro-copy">Här visas utvalda filmer och projekt från A+ Studios.</p>
     </div>
+    <section class="pf-about" id="om-oss" aria-labelledby="about-title">
+      <div>
+        <p class="pf-eyebrow">Om oss</p>
+        <h2 id="about-title">Ett filmgäng i Alingsås.</h2>
+      </div>
+      <div class="pf-about-copy">
+        <p>Vi började med att göra kortfilm med kompisar. Nu vill vi också göra korta filmer för lokala företag och föreningar, med samma intresse för människor och små berättelser.</p>
+        <p>Vi börjar med en fråga: vad vill du att tittaren ska minnas? Sedan tar vi fram en idé, filmar och klipper för där filmen ska visas.</p>
+        <a href="/om-oss">Mer om oss <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
     <section aria-labelledby="selected">
       <h2 class="pf-section-label" id="selected">Projekt <span>Exempel</span></h2>
       <div class="pf-projects">
