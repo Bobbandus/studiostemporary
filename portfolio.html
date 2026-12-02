@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio för A+ Studios i Alingsås.">
+  <meta name="theme-color" content="#f5f2ea">
+  <title>Portfolio | A+ Studios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:light;--paper:#f5f2ea;--ink:#191a18;--muted:#626158;--line:#d6d1c5;--red:#a32620}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 Inter,system-ui,sans-serif}
+    a{color:inherit;text-underline-offset:.2em}
+    a:focus-visible{outline:2px solid var(--red);outline-offset:5px}
+    .wrap{width:min(100% - 3rem,70rem);margin-inline:auto}
+    .header,.footer{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .header{min-height:5rem;border-bottom:1px solid var(--line)}
+    .wordmark{font:900 1.15rem/1 Archivo,system-ui,sans-serif;text-decoration:none;letter-spacing:-.04em}
+    .wordmark span{color:var(--red)}
+    nav{display:flex;flex-wrap:wrap;justify-content:flex-end;column-gap:1.2rem;row-gap:.3rem;font-size:.84rem;font-weight:600}
+    nav a,.footer a{text-decoration:none}
+    nav a:hover,.footer a:hover,.wordmark:hover{text-decoration:underline}
+    .intro{padding-block:clamp(3.2rem,8vw,7.2rem) clamp(2.2rem,6vw,4.7rem)}
+    .eyebrow{margin:0 0 .75rem;color:var(--red);font-size:.77rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+    h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1;letter-spacing:-.055em;font-weight:900}
+    h1{font-size:clamp(3.4rem,12vw,9.5rem);margin:0}
+    .intro-copy{max-width:37ch;margin:1.05rem 0 0;color:var(--muted);font-size:clamp(1rem,2vw,1.3rem)}
+    .section-label{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding:.85rem 0;margin:0;color:var(--muted);font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+    .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,2rem);padding-bottom:1.75rem;border-bottom:1px solid var(--line)}
+    .project{min-width:0}
+    .placeholder{position:relative;overflow:hidden;border-radius:4px;aspect-ratio:16/10;background:#e2d9ca}
+    .placeholder svg{width:100%;height:100%;display:block}
+    .placeholder span{position:absolute;bottom:.65rem;left:.65rem;background:var(--paper);color:var(--ink);font-size:.68rem;font-weight:700;letter-spacing:.07em;padding:.2rem .52rem;text-transform:uppercase}
+    .project-copy{padding-top:.9rem}
+    .project-copy .project-type{color:var(--red);font-size:.7rem;letter-spacing:.11em;text-transform:uppercase;font-weight:700}
+    .project-copy h3{margin:.4rem 0 0;font-size:clamp(1.35rem,3vw,2.2rem)}
+    .project-copy p{margin:.35rem 0 0;color:var(--muted);font-size:.9rem}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:2.9rem;padding:.6rem 1.05rem;border:1px solid var(--ink);border-radius:3px;text-decoration:none;font-size:.88rem;font-weight:700}
+    .button:hover{background:var(--ink);color:var(--paper)}
+    .contact{display:flex;justify-content:space-between;align-items:end;gap:1.8rem;padding:clamp(2.9rem,8vw,5.8rem) 0}
+    .contact h2{margin:0;font-size:clamp(2rem,6vw,4rem)}
+    .contact p:not(.eyebrow){margin:.9rem 0 0;color:var(--muted);max-width:43ch}
+    .primary{background:var(--ink);color:var(--paper);flex-shrink:0}
+    .primary:hover{background:transparent;color:var(--ink)}
+    .footer{border-top:1px solid var(--line);min-height:4.7rem;font-size:.79rem;color:var(--muted)}
+    @media(max-width:37rem){.wrap{width:calc(100% - 2rem)}.header{min-height:4.4rem}.projects{grid-template-columns:1fr;gap:1.5rem}.contact{align-items:flex-start;flex-direction:column;gap:1.2rem}}
+  </style>
+</head>
+<body>
+  <header class="header wrap">
+    <a class="wordmark" href="/" aria-label="A+ Studios, länkhubb">A<span>+</span> Studios</a>
+    <nav aria-label="Huvudmeny">
+      <a href="/home">Webbplats</a>
+      <a href="/kontakt">Kontakt</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <p class="eyebrow">A+ Studios · Alingsås</p>
+      <h1>Portfolio</h1>
+      <p class="intro-copy">Här visas utvalda filmer och projekt från A+ Studios.</p>
+    </div>
+    <section aria-labelledby="selected">
+      <h2 class="section-label" id="selected">Projekt <span>Exempel</span></h2>
+      <div class="projects">
+        <!-- Byt exempelgrafiken mot projektets bild när materialet är klart. -->
+        <article class="project">
+          <div class="placeholder">
+            <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstrakt platshållarbild för projekt 1">
+              <rect width="640" height="400" fill="#e2d9ca"/>
+              <circle cx="178" cy="124" r="84" fill="#b96550" opacity=".72"/>
+              <path d="M0 333 176 219 291 281 420 146 640 322V400H0Z" fill="#9c4c39" opacity=".86"/>
+            </svg>
+            <span aria-hidden="true">Exempelbild</span>
+          </div>
+          <div class="project-copy">
+            <p class="project-type">Kategori · År</p>
+            <h3>Projekttitel 01</h3>
+            <p>Kort beskrivning av idén, uppdraget och vad som levererades.</p>
+          </div>
+        </article>
+        <!-- Byt exempelgrafiken mot projektets bild när materialet är klart. -->
+        <article class="project">
+          <div class="placeholder">
+            <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstrakt platshållarbild för projekt 2">
+              <rect width="640" height="400" fill="#deded3"/>
+              <circle cx="355" cy="118" r="92" fill="#738d7b" opacity=".72"/>
+              <path d="M0 304 147 173 309 291 484 214 640 338V400H0Z" fill="#496256" opacity=".86"/>
+            </svg>
+            <span aria-hidden="true">Exempelbild</span>
+          </div>
+          <div class="project-copy">
+            <p class="project-type">Kategori · År</p>
+            <h3>Projekttitel 02</h3>
+            <p>Kort beskrivning av idén, uppdraget och vad som levererades.</p>
+          </div>
+        </article>
+        <!-- Byt exempelgrafiken mot projektets bild när materialet är klart. -->
+        <article class="project">
+          <div class="placeholder">
+            <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstrakt platshållarbild för projekt 3">
+              <rect width="640" height="400" fill="#e4d7cc"/>
+              <circle cx="470" cy="144" r="98" fill="#9f798a" opacity=".72"/>
+              <path d="M0 323 183 275 349 170 512 272 640 235V400H0Z" fill="#705165" opacity=".86"/>
+            </svg>
+            <span aria-hidden="true">Exempelbild</span>
+          </div>
+          <div class="project-copy">
+            <p class="project-type">Kategori · År</p>
+            <h3>Projekttitel 03</h3>
+            <p>Kort beskrivning av idén, uppdraget och vad som levererades.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Jobba med oss</p>
+        <h2 id="contact-title">Har du något att visa?</h2>
+        <p>En rätt fler borde prova. Ett hantverk få har sett. Berätta vad du vill att folk ska upptäcka.</p>
+      </div>
+      <a class="button primary" href="/kontakt">Hör av dig <span aria-hidden="true">&nbsp;→</span></a>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <span>© 2026 A+ Studios</span>
+    <a href="https://www.youtube.com/@A-plus-studios">YouTube ↗</a>
+  </footer>
+</body>
+</html>

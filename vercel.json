@@ -17,6 +17,10 @@
       "dest": "/projekt.html"
     },
     {
+      "src": "/portfolio",
+      "dest": "/portfolio.html"
+    },
+    {
       "src": "/utrustning",
       "dest": "/utrustning.html"
     },
